@@ -137,7 +137,9 @@ GMU Smoke Monitoring System/
     └── TACTICSANSEXD-BLDIT.OTF  # Project display font
 ```
 
-The current repository is intentionally lightweight and does not require a frontend build system such as React, Vite, or Node.js.
+### Web and Android versions
+
+The browser dashboard runs directly from the root HTML, CSS and JavaScript files. The [Capacitor configuration](capacitor.config.json) points to [www](www/) for the [Android project](android/). These directories contain separate copies of the dashboard. When changing a script or asset, check both versions before building the Android app.
 
 ## Getting Started
 
@@ -161,12 +163,7 @@ Using a local HTTP server is preferable to opening the files directly with `file
 
 ### Login
 
-The current frontend demo login is implemented entirely in JavaScript:
-
-```text
-Username: admin
-Password: admin
-```
+The [login screen](login.html) checks the demo account in [login.js](login.js).
 
 The credentials are stored in client-side source code and are **not suitable for production security**. For a real deployment, authentication should be moved to a server-side system with secure credential storage and session management.
 
@@ -296,7 +293,7 @@ Potential improvements include:
 
 The project demonstrates how IoT sensing, cloud-connected data handling, web visualization, and remote device control can be combined into a practical monitoring system.
 
-## Author / Contributors
+## Contributors
 
 ### Project Team
 
@@ -317,3 +314,7 @@ No explicit open-source license is currently defined in the repository. Until a 
 ## Repository
 
 [GitHub — gmu-smoke-app](https://github.com/adithybommanahalli-ui/gmu-smoke-app)
+
+## Author
+
+Aditya Basavaraj
