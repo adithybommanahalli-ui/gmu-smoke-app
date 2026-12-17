@@ -10,6 +10,12 @@
   <a href="https://github.com/adithybommanahalli-ui/gmu-smoke-app">Repository</a>
 </p>
 
+## Illustrated walkthrough
+
+[![Inspect a sample sensor reading over time](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/gmu-smoke-app/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/gmu-smoke-app/main/docs/walkthrough.mp4)
+
 ## Overview
 
 The **GMU Smoke Monitoring System** is an IoT-based monitoring dashboard developed as a Project Based Learning (PBL) project under the Department of Computer Science & Engineering at **GM University, Davanagere**.
